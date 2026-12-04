@@ -17,10 +17,11 @@
 **РЕШЕНИЕ**
 
 ```cpp
+#pragma once
 #include <iostream>
 
 class box{
-private:
+protected:
     double length;
     double width;
     double height;
