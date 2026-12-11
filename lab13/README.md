@@ -1,37 +1,3 @@
-### Схема расположения объектов в памяти
-
-```mermaid
-flowchart LR
-    subgraph box_obj ["Объект a (box)"]
-        direction TB
-        vptr1["vptr (8 байт)<br/>смещение +0"]
-        f1["Поле 1 (x)<br/>смещение +8"]
-        f2["Поле 2 (y)"]
-        f3["Поле 3 (z)"]
-    end
-
-    subgraph vtable_box ["vtable (box)"]
-        m1["box::volume()"]
-    end
-
-    subgraph extbox_obj ["Объект b (extbox)"]
-        direction TB
-        vptr2["vptr (8 байт)<br/>смещение +0"]
-        ef1["Поле 1 (x)<br/>смещение +8"]
-        ef2["Поле 2 (y)"]
-        ef3["Поле 3 (z)"]
-        ef4["Поле 4 (extbox)"]
-    end
-
-    subgraph vtable_extbox ["vtable (extbox)"]
-        m2["extbox::volume()"]
-    end
-
-    vptr1 --> m1
-    vptr2 --> m2
-```
-
-
 # Языки программирования
 ## Лабораторная работа 13
 
